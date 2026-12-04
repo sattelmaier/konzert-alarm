@@ -17,7 +17,6 @@ JSON lines (the GitHub Action turns them into one issue = email). Standard libra
 """
 import csv, html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta
-import apple_music
 
 UA = "Mozilla/5.0 (compatible; personal concert alarm; few requests/day)"
 VISIONS = "https://www.visions.de/wp-json/wp/v2/"
@@ -247,11 +246,11 @@ def write_readme(rows):
              "Updated daily; a new concert by one of your bands opens an issue (= email).", "",
              f"**{len(matches)}** concerts by your bands · **{len(upcoming)}** concerts in the region · "
              "your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)", "",
-             "## 🎯 Your bands", "", "| Date | Band | City | Venue | Why | |", "|---|---|---|---|---|---|"]
+             "## 🎯 Your bands", "", "| Date | Band | City | Venue | Why |", "|---|---|---|---|---|"]
     for r in matches:
         so = " ⚠️ sold out" if r["sold_out"] else ""
         lines.append(f"| {r['date']} | [{md(r['artist'])}]({r['link']}){so} | {md(r['city'])} | {md(r['venue'])} "
-                     f"| {md(r['watch'])} | [🎧]({apple_music.artist_link(r['artist'].split(',')[0])}) |")
+                     f"| {md(r['watch'])} |")
     lines += ["", "## All concerts in the region", ""]
     month = ""
     for r in upcoming:
@@ -291,7 +290,6 @@ def main():
     rows = sorted(rows.values(), key=lambda r: (r["date"], r["city"], r["artist"]))
     write_csv("concerts.csv", CONCERT_FIELDS, rows)
     write_readme(rows)
-    apple_music.save()
     if not first_run:
         for c in sorted(new_matches, key=lambda r: r["date"]):
             print(json.dumps(c, ensure_ascii=False))
