@@ -1,0 +1,40 @@
+name: Konzert-Alarm
+
+on:
+  schedule:
+    - cron: "11 8 * * *"   # every day at 08:11 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  concerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Look for concerts near Mannheim, Karlsruhe, Mainz, Stuttgart and Frankfurt
+        env:
+          APPLE_MUSIC_BUDGET: "40"
+        run: python3 scripts/concerts.py > new.jsonl
+
+      - name: Commit updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md concerts.csv watchlist.csv cache/
+          if git diff --cached --quiet; then echo "No changes."; else git commit -m "Update concerts" && git push; fi
+
+      - name: Email about new concerts of your bands (one issue per day)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ -s new.jsonl ] || { echo "No new concerts of your bands."; exit 0; }
+          list=$(jq -r '"- **\(.date)** · [\(.artist)](\(.link)) · \(.city)\(if .venue != "" then ", " + .venue else "" end)\(if .sold_out == "yes" then " ⚠️ sold out" else "" end)  \n  _\(.watch)_"' new.jsonl)
+          n=$(wc -l < new.jsonl)
+          body=$(printf 'New concerts by your bands near you:\n\n%s\n\nAll concerts: see the README of this repository.\n\n@%s' "$list" "$OWNER")
+          gh issue create --title "🎤 $n new concert(s) by your bands" --body "$body"
