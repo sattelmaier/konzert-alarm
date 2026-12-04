@@ -6,55 +6,55 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 ## 🎯 Your bands
 
-| Date | Band | City | Venue | Why |
-|---|---|---|---|---|
-| 2026-12-06 | [The Revival Tour: Chuck Ragan, Frank Turner, Tim Barry & Ben Nichols](https://www.visions.de/tourevent/the-revival-tour-chuck-ragan-frank-turner-tim-barry-ben-nichols-in-wiesbaden/) | Wiesbaden | Schlachthof | Frank Turner (VISIONS Album der Woche) |
-| 2026-12-09 | [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | CHELSEA WOLFE (VISIONS Album der Woche); A.A. WILLIAMS (VISIONS review 8 points) |
-| 2026-12-11 | [Kadavar](https://www.visions.de/tourevent/kadavar-in-darmstadt/) | Darmstadt | Centralstation | Kadavar (VISIONS Album der Woche) |
-| 2026-12-12 | [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | ACCEPT (Deaf Forever featured) |
-| 2027-01-12 | [U.D.O.](https://www.deaf-forever.de/concert/u-d-o-4/) | Frankfurt a.M. | Batschkapp | U.D.O. (Deaf Forever featured) |
-| 2027-01-15 | [Comeback Kid](https://www.visions.de/tourevent/comeback-kid-in-karlsruhe/) | Karlsruhe | Substage | Comeback Kid (VISIONS review 8 points) |
-| 2027-01-16 | [Itchy](https://www.visions.de/tourevent/itchy-in-stuttgart/) | Stuttgart | Wagenhallen | Itchy (VISIONS review 8 points) |
-| 2027-01-18 | [U.D.O.](https://www.deaf-forever.de/concert/u-d-o-9/) | Stuttgart | LKA Longhorn | U.D.O. (Deaf Forever featured) |
-| 2027-02-06 | [Spanish Love Songs](https://www.visions.de/tourevent/spanish-love-songs-in-karlsruhe/) | Karlsruhe | P8 | Spanish Love Songs (VISIONS review 8 points) |
-| 2027-02-14 | [The Intersphere](https://www.visions.de/tourevent/the-intersphere-in-frankfurt/) | Frankfurt | Das Bett | The Intersphere (VISIONS Album der Woche) |
-| 2027-02-19 | [Fjørt](https://www.visions.de/tourevent/fjort-in-reutlingen-2/) | Reutlingen | Frank K | Fjørt (VISIONS Album der Woche) |
-| 2027-02-20 | [Fjørt](https://www.visions.de/tourevent/fjort-in-karlsruhe-3/) | Karlsruhe | Alte Hackerei | Fjørt (VISIONS Album der Woche) |
-| 2027-02-22 | [Samiam](https://www.visions.de/tourevent/samiam-in-wiesbaden/) | Wiesbaden | Schlachthof | Samiam (VISIONS Album der Woche) |
-| 2027-02-23 | [Agatha Is Dead!](https://www.visions.de/tourevent/agatha-is-dead-in-reutlingen/) | Reutlingen | Franz K | Agatha Is Dead! (VISIONS review 9 points) |
-| 2027-02-26 | [The Menzingers](https://www.visions.de/tourevent/the-menzingers-in-wiesbaden/) | Wiesbaden | Schlachthof | The Menzingers (VISIONS Album der Woche) |
-| 2027-03-05 | [Feine Sahne Fischfilet](https://www.visions.de/tourevent/feine-sahne-fischfilet-in-mannheim/) | Mannheim | Maimarktclub | Feine Sahne Fischfilet (VISIONS Album der Woche) |
-| 2027-03-05 | [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-5/) | Wiesbaden | Schlachthof, Wiesbaden | THE HALO EFFECT (VISIONS Album der Woche) |
-| 2027-03-06 | [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-wiesbaden/) | Wiesbaden | Schlachthof | Blues Pills (VISIONS Album der Woche) |
-| 2027-03-06 | [Graveyard](https://www.visions.de/tourevent/graveyard-in-wiesbaden/) | Wiesbaden | Schlachthof | Graveyard (VISIONS Album der Woche) |
-| 2027-03-12 | [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-stuttgart/) | Stuttgart | Im Wizemann | Blues Pills (VISIONS Album der Woche) |
-| 2027-03-12 | [Graveyard](https://www.visions.de/tourevent/graveyard-in-stuttgart-2/) | Stuttgart | Im Wizemann | Graveyard (VISIONS Album der Woche) |
-| 2027-03-12 | [Musa Dagh](https://www.visions.de/tourevent/musa-dagh-in-stuttgart/) | Stuttgart | Goldmarks | Musa Dagh (VISIONS Album der Woche) |
-| 2027-03-12 | [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-9/) | Wiesbaden | Kesselhaus | THE HALO EFFECT (VISIONS Album der Woche) |
-| 2027-03-13 | [Pascow](https://www.visions.de/tourevent/pascow-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | Pascow (VISIONS Album der Woche) |
-| 2027-03-14 | [King Buffalo](https://www.visions.de/tourevent/king-buffalo-in-stuttgart/) | Stuttgart | Im Wizemann | King Buffalo (VISIONS Album der Woche) |
-| 2027-03-18 | [Anthrax](https://www.visions.de/tourevent/anthrax-in-stuttgart/) | Stuttgart | LKA Longhorn | Anthrax (VISIONS Album der Woche) |
-| 2027-03-25 | [Fat Dog](https://www.visions.de/tourevent/fat-dog-in-frankfurt/) | Frankfurt | Zoom | Fat Dog (VISIONS review 10 points) |
-| 2027-04-01 | [The Pineapple Thief](https://www.visions.de/tourevent/the-pineapple-thief-in-frankfurt-2/) | Frankfurt |  | The Pineapple Thief (VISIONS review 8 points) |
-| 2027-04-06 | [Mastodon](https://www.visions.de/tourevent/mastodon-in-wiesbaden/) | Wiesbaden | Schlachthof | Mastodon (VISIONS Album der Woche) |
-| 2027-04-16 | [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-frankfurt/) | Frankfurt | Festhalle Frankfurt | Trivium (VISIONS Album der Woche) |
-| 2027-04-22 | [Hot Water Music](https://www.visions.de/tourevent/hot-water-music-in-stuttgart-2/) | Stuttgart | Im Wizemann | Hot Water Music (VISIONS Album der Woche) |
-| 2027-04-23 | [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-stuttgart/) | Stuttgart | Hanns-Martin-Schleyer-Halle | Trivium (VISIONS Album der Woche) |
-| 2027-05-03 | [Quicksand](https://www.visions.de/tourevent/quicksand-in-stuttgart/) | Stuttgart | Im Wizemann | Quicksand (VISIONS Album der Woche) |
-| 2027-05-04 | [Quicksand](https://www.visions.de/tourevent/quicksand-in-frankfurt-am-main/) | Frankfurt am Main | Zoom | Quicksand (VISIONS Album der Woche) |
-| 2027-05-05 | [Pascow](https://www.visions.de/tourevent/pascow-in-stuttgart/) | Stuttgart | Im Wizemann | Pascow (VISIONS Album der Woche) |
-| 2027-05-06 | [Pascow](https://www.visions.de/tourevent/pascow-in-heidelberg-2/) | Heidelberg | Halle 02 | Pascow (VISIONS Album der Woche) |
-| 2027-05-07 | [Madsen](https://www.visions.de/tourevent/madsen-in-darmstadt/) | Darmstadt | Centralstation | Madsen (VISIONS Album der Woche) |
-| 2027-05-07 | [The Intersphere](https://www.visions.de/tourevent/the-intersphere-in-stuttgart/) | Stuttgart | Im Wizemann | The Intersphere (VISIONS Album der Woche) |
-| 2027-05-15 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | Die Ärzte (VISIONS Album der Woche) |
-| 2027-05-16 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt-2/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | Die Ärzte (VISIONS Album der Woche) |
-| 2027-05-24 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-2/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) |
-| 2027-05-25 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-3/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) |
-| 2027-06-20 | [Neurosis](https://www.visions.de/tourevent/neurosis-in-wiesbaden/) | Wiesbaden | Schlachthof | Neurosis (VISIONS review 11 points) |
-| 2027-07-06 | [Beth Gibbons](https://www.visions.de/tourevent/beth-gibbons-in-frankfurt-am-main/) | Frankfurt am Main |  | Beth Gibbons (VISIONS Album der Woche) |
-| 2027-10-21 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-mannheim/) | Mannheim | Maimarktclub | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) |
-| 2027-10-22 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) |
-| 2027-10-23 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-stuttgart/) ⚠️ sold out | Stuttgart | LKA Longhorn | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) |
+| Date | Band | City | Venue | Why | |
+|---|---|---|---|---|---|
+| 2026-12-06 | [The Revival Tour: Chuck Ragan, Frank Turner, Tim Barry & Ben Nichols](https://www.visions.de/tourevent/the-revival-tour-chuck-ragan-frank-turner-tim-barry-ben-nichols-in-wiesbaden/) | Wiesbaden | Schlachthof | Frank Turner (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=The%20Revival%20Tour%3A%20Chuck%20Ragan) |
+| 2026-12-09 | [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | CHELSEA WOLFE (VISIONS Album der Woche); A.A. WILLIAMS (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/chelsea-wolfe/252188912) |
+| 2026-12-11 | [Kadavar](https://www.visions.de/tourevent/kadavar-in-darmstadt/) | Darmstadt | Centralstation | Kadavar (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/kadavar/534423387) |
+| 2026-12-12 | [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | ACCEPT (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/accept/545085) |
+| 2027-01-12 | [U.D.O.](https://www.deaf-forever.de/concert/u-d-o-4/) | Frankfurt a.M. | Batschkapp | U.D.O. (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/u-d-o/530051897) |
+| 2027-01-15 | [Comeback Kid](https://www.visions.de/tourevent/comeback-kid-in-karlsruhe/) | Karlsruhe | Substage | Comeback Kid (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/comeback-kid/7581156) |
+| 2027-01-16 | [Itchy](https://www.visions.de/tourevent/itchy-in-stuttgart/) | Stuttgart | Wagenhallen | Itchy (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/itchy/82420310) |
+| 2027-01-18 | [U.D.O.](https://www.deaf-forever.de/concert/u-d-o-9/) | Stuttgart | LKA Longhorn | U.D.O. (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/u-d-o/530051897) |
+| 2027-02-06 | [Spanish Love Songs](https://www.visions.de/tourevent/spanish-love-songs-in-karlsruhe/) | Karlsruhe | P8 | Spanish Love Songs (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/spanish-love-songs/982837028) |
+| 2027-02-14 | [The Intersphere](https://www.visions.de/tourevent/the-intersphere-in-frankfurt/) | Frankfurt | Das Bett | The Intersphere (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-intersphere/480702943) |
+| 2027-02-19 | [Fjørt](https://www.visions.de/tourevent/fjort-in-reutlingen-2/) | Reutlingen | Frank K | Fjørt (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/fj%C3%B8rt/581873500) |
+| 2027-02-20 | [Fjørt](https://www.visions.de/tourevent/fjort-in-karlsruhe-3/) | Karlsruhe | Alte Hackerei | Fjørt (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/fj%C3%B8rt/581873500) |
+| 2027-02-22 | [Samiam](https://www.visions.de/tourevent/samiam-in-wiesbaden/) | Wiesbaden | Schlachthof | Samiam (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/samiam/4620142) |
+| 2027-02-23 | [Agatha Is Dead!](https://www.visions.de/tourevent/agatha-is-dead-in-reutlingen/) | Reutlingen | Franz K | Agatha Is Dead! (VISIONS review 9 points) | [🎧](https://music.apple.com/de/artist/agatha-is-dead/1602271240) |
+| 2027-02-26 | [The Menzingers](https://www.visions.de/tourevent/the-menzingers-in-wiesbaden/) | Wiesbaden | Schlachthof | The Menzingers (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-menzingers/259772848) |
+| 2027-03-05 | [Feine Sahne Fischfilet](https://www.visions.de/tourevent/feine-sahne-fischfilet-in-mannheim/) | Mannheim | Maimarktclub | Feine Sahne Fischfilet (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/feine-sahne-fischfilet/566587098) |
+| 2027-03-05 | [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-5/) | Wiesbaden | Schlachthof, Wiesbaden | THE HALO EFFECT (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-halo-effect/1592180647) |
+| 2027-03-06 | [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-wiesbaden/) | Wiesbaden | Schlachthof | Blues Pills (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/blues-pills/523499256) |
+| 2027-03-06 | [Graveyard](https://www.visions.de/tourevent/graveyard-in-wiesbaden/) | Wiesbaden | Schlachthof | Graveyard (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/graveyard/267826523) |
+| 2027-03-12 | [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-stuttgart/) | Stuttgart | Im Wizemann | Blues Pills (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/blues-pills/523499256) |
+| 2027-03-12 | [Graveyard](https://www.visions.de/tourevent/graveyard-in-stuttgart-2/) | Stuttgart | Im Wizemann | Graveyard (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/graveyard/267826523) |
+| 2027-03-12 | [Musa Dagh](https://www.visions.de/tourevent/musa-dagh-in-stuttgart/) | Stuttgart | Goldmarks | Musa Dagh (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/musa-dagh/1586444455) |
+| 2027-03-12 | [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-9/) | Wiesbaden | Kesselhaus | THE HALO EFFECT (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-halo-effect/1592180647) |
+| 2027-03-13 | [Pascow](https://www.visions.de/tourevent/pascow-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | Pascow (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/pascow/265088908) |
+| 2027-03-14 | [King Buffalo](https://www.visions.de/tourevent/king-buffalo-in-stuttgart/) | Stuttgart | Im Wizemann | King Buffalo (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/king-buffalo/779559027) |
+| 2027-03-18 | [Anthrax](https://www.visions.de/tourevent/anthrax-in-stuttgart/) | Stuttgart | LKA Longhorn | Anthrax (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/anthrax/80417) |
+| 2027-03-25 | [Fat Dog](https://www.visions.de/tourevent/fat-dog-in-frankfurt/) | Frankfurt | Zoom | Fat Dog (VISIONS review 10 points) | [🎧](https://music.apple.com/de/artist/fat-dog/1696953372) |
+| 2027-04-01 | [The Pineapple Thief](https://www.visions.de/tourevent/the-pineapple-thief-in-frankfurt-2/) | Frankfurt |  | The Pineapple Thief (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/the-pineapple-thief/278648772) |
+| 2027-04-06 | [Mastodon](https://www.visions.de/tourevent/mastodon-in-wiesbaden/) | Wiesbaden | Schlachthof | Mastodon (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/mastodon/65922937) |
+| 2027-04-16 | [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-frankfurt/) | Frankfurt | Festhalle Frankfurt | Trivium (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=In%20Flames%20%26%20Trivium) |
+| 2027-04-22 | [Hot Water Music](https://www.visions.de/tourevent/hot-water-music-in-stuttgart-2/) | Stuttgart | Im Wizemann | Hot Water Music (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/hot-water-music/2970498) |
+| 2027-04-23 | [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-stuttgart/) | Stuttgart | Hanns-Martin-Schleyer-Halle | Trivium (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=In%20Flames%20%26%20Trivium) |
+| 2027-05-03 | [Quicksand](https://www.visions.de/tourevent/quicksand-in-stuttgart/) | Stuttgart | Im Wizemann | Quicksand (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/quicksand/118515) |
+| 2027-05-04 | [Quicksand](https://www.visions.de/tourevent/quicksand-in-frankfurt-am-main/) | Frankfurt am Main | Zoom | Quicksand (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/quicksand/118515) |
+| 2027-05-05 | [Pascow](https://www.visions.de/tourevent/pascow-in-stuttgart/) | Stuttgart | Im Wizemann | Pascow (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/pascow/265088908) |
+| 2027-05-06 | [Pascow](https://www.visions.de/tourevent/pascow-in-heidelberg-2/) | Heidelberg | Halle 02 | Pascow (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/pascow/265088908) |
+| 2027-05-07 | [Madsen](https://www.visions.de/tourevent/madsen-in-darmstadt/) | Darmstadt | Centralstation | Madsen (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/madsen/49302704) |
+| 2027-05-07 | [The Intersphere](https://www.visions.de/tourevent/the-intersphere-in-stuttgart/) | Stuttgart | Im Wizemann | The Intersphere (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-intersphere/480702943) |
+| 2027-05-15 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
+| 2027-05-16 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt-2/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
+| 2027-05-24 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-2/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
+| 2027-05-25 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-3/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
+| 2027-06-20 | [Neurosis](https://www.visions.de/tourevent/neurosis-in-wiesbaden/) | Wiesbaden | Schlachthof | Neurosis (VISIONS review 11 points) | [🎧](https://music.apple.com/de/artist/neurosis/18870036) |
+| 2027-07-06 | [Beth Gibbons](https://www.visions.de/tourevent/beth-gibbons-in-frankfurt-am-main/) | Frankfurt am Main |  | Beth Gibbons (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/beth-gibbons/1978863) |
+| 2027-10-21 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-mannheim/) | Mannheim | Maimarktclub | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
+| 2027-10-22 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
+| 2027-10-23 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-stuttgart/) ⚠️ sold out | Stuttgart | LKA Longhorn | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
 
 ## All concerts in the region
 
