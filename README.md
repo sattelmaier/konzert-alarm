@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **100** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**47** concerts by your bands · **98** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -63,8 +63,6 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
-| 2026-12-04 | [Terror](https://www.visions.de/tourevent/terror-in-karlsruhe/) | Karlsruhe | Substage | VISIONS |
-| 2026-12-04 | [The Pill](https://www.visions.de/tourevent/the-pill-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2026-12-05 | [Pinhead](https://www.visions.de/tourevent/pinhead-in-frankfurt/) | Frankfurt |  | VISIONS |
 | 2026-12-05 | [Napalm Death](https://www.visions.de/tourevent/napalm-death-in-mainz/) | Mainz | KUZ | VISIONS |
 | 2026-12-06 | [SOEN](https://www.deaf-forever.de/concert/soen-6/) | Mannheim | Alte Feuerwache | Deaf Forever |
