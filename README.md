@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **98** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**47** concerts by your bands · **96** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -63,8 +63,6 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
-| 2026-12-05 | [Pinhead](https://www.visions.de/tourevent/pinhead-in-frankfurt/) | Frankfurt |  | VISIONS |
-| 2026-12-05 | [Napalm Death](https://www.visions.de/tourevent/napalm-death-in-mainz/) | Mainz | KUZ | VISIONS |
 | 2026-12-06 | [SOEN](https://www.deaf-forever.de/concert/soen-6/) | Mannheim | Alte Feuerwache | Deaf Forever |
 | 2026-12-06 | 🎯 [The Revival Tour: Chuck Ragan, Frank Turner, Tim Barry & Ben Nichols](https://www.visions.de/tourevent/the-revival-tour-chuck-ragan-frank-turner-tim-barry-ben-nichols-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2026-12-09 | 🎯 [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | Deaf Forever + VISIONS |
