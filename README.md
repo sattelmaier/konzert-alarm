@@ -2,13 +2,12 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **96** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**47** concerts by your bands · **95** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
 | Date | Band | City | Venue | Why | |
 |---|---|---|---|---|---|
-| 2026-12-06 | [The Revival Tour: Chuck Ragan, Frank Turner, Tim Barry & Ben Nichols](https://www.visions.de/tourevent/the-revival-tour-chuck-ragan-frank-turner-tim-barry-ben-nichols-in-wiesbaden/) | Wiesbaden | Schlachthof | Frank Turner (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=The%20Revival%20Tour%3A%20Chuck%20Ragan) |
 | 2026-12-09 | [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | CHELSEA WOLFE (VISIONS Album der Woche); A.A. WILLIAMS (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/chelsea-wolfe/252188912) |
 | 2026-12-11 | [Kadavar](https://www.visions.de/tourevent/kadavar-in-darmstadt/) | Darmstadt | Centralstation | Kadavar (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/kadavar/534423387) |
 | 2026-12-12 | [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | ACCEPT (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/accept/545085) |
@@ -37,6 +36,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-03-25 | [Fat Dog](https://www.visions.de/tourevent/fat-dog-in-frankfurt/) | Frankfurt | Zoom | Fat Dog (VISIONS review 10 points) | [🎧](https://music.apple.com/de/artist/fat-dog/1696953372) |
 | 2027-04-01 | [The Pineapple Thief](https://www.visions.de/tourevent/the-pineapple-thief-in-frankfurt-2/) | Frankfurt |  | The Pineapple Thief (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/the-pineapple-thief/278648772) |
 | 2027-04-06 | [Mastodon](https://www.visions.de/tourevent/mastodon-in-wiesbaden/) | Wiesbaden | Schlachthof | Mastodon (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/mastodon/65922937) |
+| 2027-04-11 | [MSG](https://www.deaf-forever.de/concert/msg-11/) | Heidelberg | Halle 02 | MSG (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/msg/1785062401) |
 | 2027-04-16 | [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-frankfurt/) | Frankfurt | Festhalle Frankfurt | Trivium (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=In%20Flames%20%26%20Trivium) |
 | 2027-04-22 | [Hot Water Music](https://www.visions.de/tourevent/hot-water-music-in-stuttgart-2/) | Stuttgart | Im Wizemann | Hot Water Music (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/hot-water-music/2970498) |
 | 2027-04-23 | [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-stuttgart/) | Stuttgart | Hanns-Martin-Schleyer-Halle | Trivium (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=In%20Flames%20%26%20Trivium) |
@@ -63,8 +63,6 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
-| 2026-12-06 | [SOEN](https://www.deaf-forever.de/concert/soen-6/) | Mannheim | Alte Feuerwache | Deaf Forever |
-| 2026-12-06 | 🎯 [The Revival Tour: Chuck Ragan, Frank Turner, Tim Barry & Ben Nichols](https://www.visions.de/tourevent/the-revival-tour-chuck-ragan-frank-turner-tim-barry-ben-nichols-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2026-12-09 | 🎯 [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | Deaf Forever + VISIONS |
 | 2026-12-11 | 🎯 [Kadavar](https://www.visions.de/tourevent/kadavar-in-darmstadt/) | Darmstadt | Centralstation | VISIONS |
 | 2026-12-11 | [Zebrahead](https://www.visions.de/tourevent/zebrahead-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
@@ -142,6 +140,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-04-01 | 🎯 [The Pineapple Thief](https://www.visions.de/tourevent/the-pineapple-thief-in-frankfurt-2/) | Frankfurt |  | VISIONS |
 | 2027-04-06 | 🎯 [Mastodon](https://www.visions.de/tourevent/mastodon-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-04-09 | [Dÿse](https://www.visions.de/tourevent/dyse-in-stuttgart/) | Stuttgart | Goldmarks | VISIONS |
+| 2027-04-11 | 🎯 [MSG](https://www.deaf-forever.de/concert/msg-11/) | Heidelberg | Halle 02 | Deaf Forever |
 | 2027-04-16 | 🎯 [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-frankfurt/) | Frankfurt | Festhalle Frankfurt | VISIONS |
 | 2027-04-21 | [The Good The Bad And The Zugly](https://www.visions.de/tourevent/the-good-the-bad-and-the-zugly-in-wiesbaden/) | Wiesbaden | Kesselhaus | VISIONS |
 | 2027-04-22 | 🎯 [Hot Water Music](https://www.visions.de/tourevent/hot-water-music-in-stuttgart-2/) | Stuttgart | Im Wizemann | VISIONS |
