@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **95** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**47** concerts by your bands · **99** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -111,6 +111,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
 | 2027-03-01 | [Cleopatrick](https://www.visions.de/tourevent/cleopatrick-in-frankfurt-a-m/) | Frankfurt a. M. | Das Bett | VISIONS |
+| 2027-03-04 | [MOONSPELL, IOTUNN, TODOMAL](https://www.deaf-forever.de/concert/moonspell-iotunn-todomal/) | Langen | Neue Stadthalle Langen | Deaf Forever |
 | 2027-03-04 | [RUSH](https://www.deaf-forever.de/concert/rush-5/) | Stuttgart | Hanns-Martin-Schleyer-Halle | Deaf Forever |
 | 2027-03-05 | 🎯 [Feine Sahne Fischfilet](https://www.visions.de/tourevent/feine-sahne-fischfilet-in-mannheim/) | Mannheim | Maimarktclub | VISIONS |
 | 2027-03-05 | 🎯 [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-5/) | Wiesbaden | Schlachthof, Wiesbaden | Deaf Forever |
@@ -127,10 +128,12 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-03-13 | 🎯 [Pascow](https://www.visions.de/tourevent/pascow-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | VISIONS |
 | 2027-03-14 | 🎯 [King Buffalo](https://www.visions.de/tourevent/king-buffalo-in-stuttgart/) | Stuttgart | Im Wizemann | VISIONS |
 | 2027-03-16 | [SAXON](https://www.deaf-forever.de/concert/saxon-4/) | Stuttgart | Im Wizemann | Deaf Forever |
+| 2027-03-18 | [MOONSPELL, IOTUNN, TODOMAL](https://www.deaf-forever.de/concert/moonspell-iotunn-todomal-5/) | Karlsruhe | Substage | Deaf Forever |
 | 2027-03-18 | 🎯 [Anthrax](https://www.visions.de/tourevent/anthrax-in-stuttgart/) | Stuttgart | LKA Longhorn | VISIONS |
 | 2027-03-19 | [Heidelberg Deathfest](https://www.deaf-forever.de/concert/heidelberg-deathfest/) | Heidelberg | Halle 02 | Deaf Forever |
 | 2027-03-20 | [SAXON](https://www.deaf-forever.de/concert/saxon-5/) | Wiesbaden | Kesselhaus | Deaf Forever |
 | 2027-03-21 | [THE DEAD DAISIES](https://www.deaf-forever.de/concert/the-dead-daisies-6/) | Frankfurt a.M. | Batschkapp | Deaf Forever |
+| 2027-03-21 | [MOONSPELL, IOTUNN, TODOMAL](https://www.deaf-forever.de/concert/moonspell-iotunn-todomal-8/) | Wiesbaden | Kesselhaus | Deaf Forever |
 | 2027-03-25 | 🎯 [Fat Dog](https://www.visions.de/tourevent/fat-dog-in-frankfurt/) | Frankfurt | Zoom | VISIONS |
 
 ### April 2027
@@ -138,6 +141,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
 | 2027-04-01 | 🎯 [The Pineapple Thief](https://www.visions.de/tourevent/the-pineapple-thief-in-frankfurt-2/) | Frankfurt |  | VISIONS |
+| 2027-04-02 | [Taunus Metal Festival](https://www.deaf-forever.de/concert/taunus-metal-festival/) | Oberursel | Burgwiesenhalle | Deaf Forever |
 | 2027-04-06 | 🎯 [Mastodon](https://www.visions.de/tourevent/mastodon-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-04-09 | [Dÿse](https://www.visions.de/tourevent/dyse-in-stuttgart/) | Stuttgart | Goldmarks | VISIONS |
 | 2027-04-11 | 🎯 [MSG](https://www.deaf-forever.de/concert/msg-11/) | Heidelberg | Halle 02 | Deaf Forever |
