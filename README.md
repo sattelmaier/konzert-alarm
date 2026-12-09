@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **99** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**47** concerts by your bands · **101** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -117,9 +117,11 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-03-05 | 🎯 [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-5/) | Wiesbaden | Schlachthof, Wiesbaden | Deaf Forever |
 | 2027-03-06 | 🎯 [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-03-06 | 🎯 [Graveyard](https://www.visions.de/tourevent/graveyard-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
+| 2027-03-07 | [SOEN](https://www.deaf-forever.de/concert/soen-3/) | Frankfurt a.M. | Zoom | Deaf Forever |
 | 2027-03-10 | [BOMBUS](https://www.deaf-forever.de/concert/bombus-5/) | Frankfurt a.M. | Nachtleben | Deaf Forever |
 | 2027-03-10 | [Cult Of Luna](https://www.visions.de/tourevent/cult-of-luna-in-wiesbaden-2/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-03-11 | [CASTLE](https://www.deaf-forever.de/concert/castle-3/) | Stuttgart | Schwarzer Keiler | Deaf Forever |
+| 2027-03-11 | [SOEN](https://www.deaf-forever.de/concert/soen-12/) | Stuttgart | Im Wizemann | Deaf Forever |
 | 2027-03-12 | [Mr. Irish Bastard](https://www.visions.de/tourevent/mr-irish-bastard-in-frankfurt-2/) | Frankfurt | Das Bett | VISIONS |
 | 2027-03-12 | 🎯 [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-stuttgart/) | Stuttgart | Im Wizemann | VISIONS |
 | 2027-03-12 | 🎯 [Graveyard](https://www.visions.de/tourevent/graveyard-in-stuttgart-2/) | Stuttgart | Im Wizemann | VISIONS |
