@@ -2,13 +2,12 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **101** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**48** concerts by your bands · **102** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
 | Date | Band | City | Venue | Why | |
 |---|---|---|---|---|---|
-| 2026-12-09 | [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | CHELSEA WOLFE (VISIONS Album der Woche); A.A. WILLIAMS (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/chelsea-wolfe/252188912) |
 | 2026-12-11 | [Kadavar](https://www.visions.de/tourevent/kadavar-in-darmstadt/) | Darmstadt | Centralstation | Kadavar (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/kadavar/534423387) |
 | 2026-12-12 | [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | ACCEPT (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/accept/545085) |
 | 2027-01-12 | [U.D.O.](https://www.deaf-forever.de/concert/u-d-o-4/) | Frankfurt a.M. | Batschkapp | U.D.O. (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/u-d-o/530051897) |
@@ -52,6 +51,8 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-05-25 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-3/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
 | 2027-06-20 | [Neurosis](https://www.visions.de/tourevent/neurosis-in-wiesbaden/) | Wiesbaden | Schlachthof | Neurosis (VISIONS review 11 points) | [🎧](https://music.apple.com/de/artist/neurosis/18870036) |
 | 2027-07-06 | [Beth Gibbons](https://www.visions.de/tourevent/beth-gibbons-in-frankfurt-am-main/) | Frankfurt am Main |  | Beth Gibbons (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/beth-gibbons/1978863) |
+| 2027-10-17 | [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-5/) | Stuttgart | Hanns-Martin-Schleyer-Halle | EUROPE (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/foreigner/564219) |
+| 2027-10-19 | [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-6/) | Frankfurt a.M. | Festhalle Frankfurt | EUROPE (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/foreigner/564219) |
 | 2027-10-21 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-mannheim/) | Mannheim | Maimarktclub | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
 | 2027-10-22 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
 | 2027-10-23 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-stuttgart/) ⚠️ sold out | Stuttgart | LKA Longhorn | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
@@ -63,7 +64,6 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
-| 2026-12-09 | 🎯 [CHELSEA WOLFE, A.A. WILLIAMS](https://www.deaf-forever.de/concert/chelsea-wolfe-a-a-williams-4/) | Mannheim | Capitol, Mannheim | Deaf Forever + VISIONS |
 | 2026-12-11 | 🎯 [Kadavar](https://www.visions.de/tourevent/kadavar-in-darmstadt/) | Darmstadt | Centralstation | VISIONS |
 | 2026-12-11 | [Zebrahead](https://www.visions.de/tourevent/zebrahead-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2026-12-12 | 🎯 [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | Deaf Forever |
@@ -201,6 +201,8 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
 | 2027-10-12 | [Dream Theater](https://www.visions.de/tourevent/dream-theater-in-stuttgart-2/) | Stuttgart | Porsche Arena | VISIONS |
+| 2027-10-17 | 🎯 [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-5/) | Stuttgart | Hanns-Martin-Schleyer-Halle | Deaf Forever |
+| 2027-10-19 | 🎯 [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-6/) | Frankfurt a.M. | Festhalle Frankfurt | Deaf Forever |
 | 2027-10-21 | 🎯 [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-mannheim/) | Mannheim | Maimarktclub | VISIONS |
 | 2027-10-22 | 🎯 [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-wiesbaden/) ⚠️ sold out | Wiesbaden | Schlachthof | VISIONS |
 | 2027-10-23 | 🎯 [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-stuttgart/) ⚠️ sold out | Stuttgart | LKA Longhorn | VISIONS |
