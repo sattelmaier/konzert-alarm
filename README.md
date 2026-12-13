@@ -2,13 +2,12 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**48** concerts by your bands · **101** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**47** concerts by your bands · **101** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
 | Date | Band | City | Venue | Why | |
 |---|---|---|---|---|---|
-| 2026-12-12 | [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | ACCEPT (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/accept/545085) |
 | 2027-01-12 | [U.D.O.](https://www.deaf-forever.de/concert/u-d-o-4/) | Frankfurt a.M. | Batschkapp | U.D.O. (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/u-d-o/530051897) |
 | 2027-01-15 | [Comeback Kid](https://www.visions.de/tourevent/comeback-kid-in-karlsruhe/) | Karlsruhe | Substage | Comeback Kid (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/comeback-kid/7581156) |
 | 2027-01-16 | [Itchy](https://www.visions.de/tourevent/itchy-in-stuttgart/) | Stuttgart | Wagenhallen | Itchy (VISIONS review 8 points) | [🎧](https://music.apple.com/de/artist/itchy/82420310) |
@@ -64,7 +63,6 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
-| 2026-12-12 | 🎯 [ACCEPT](https://www.deaf-forever.de/concert/accept-8/) | Offenbach | Stadthalle, Offenbach | Deaf Forever |
 | 2026-12-13 | [The Tubs](https://www.visions.de/tourevent/the-tubs-in-frankfurt/) | Frankfurt |  | VISIONS |
 | 2026-12-13 | [MYSTIC PROPHECY, IRON SAVIOR, GENERATION STEEL](https://www.deaf-forever.de/concert/mystic-prophecy-iron-savior-generation-steel-10/) | Mannheim | 7er Club | Deaf Forever |
 
@@ -158,6 +156,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
+| 2027-05-01 | [NEVERMORE, RIVERS OF NIHIL, URNE](https://www.deaf-forever.de/concert/nevermore-rivers-of-nihil-urne-3/) | Frankfurt a.M. | Batschkapp | Deaf Forever |
 | 2027-05-03 | 🎯 [Quicksand](https://www.visions.de/tourevent/quicksand-in-stuttgart/) | Stuttgart | Im Wizemann | VISIONS |
 | 2027-05-04 | 🎯 [Quicksand](https://www.visions.de/tourevent/quicksand-in-frankfurt-am-main/) | Frankfurt am Main | Zoom | VISIONS |
 | 2027-05-05 | 🎯 [Pascow](https://www.visions.de/tourevent/pascow-in-stuttgart/) | Stuttgart | Im Wizemann | VISIONS |
