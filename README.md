@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**47** concerts by your bands · **101** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**48** concerts by your bands · **102** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -46,6 +46,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-05-07 | [The Intersphere](https://www.visions.de/tourevent/the-intersphere-in-stuttgart/) | Stuttgart | Im Wizemann | The Intersphere (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-intersphere/480702943) |
 | 2027-05-15 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
 | 2027-05-16 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt-2/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
+| 2027-05-18 | [Mantar](https://www.visions.de/tourevent/mantar-in-weinheim/) | Weinheim | Cafe Central | Mantar (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/mantar/262618588) |
 | 2027-05-24 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-2/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
 | 2027-05-25 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-3/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
 | 2027-06-20 | [Neurosis](https://www.visions.de/tourevent/neurosis-in-wiesbaden/) | Wiesbaden | Schlachthof | Neurosis (VISIONS review 11 points) | [🎧](https://music.apple.com/de/artist/neurosis/18870036) |
@@ -58,13 +59,6 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 ## All concerts in the region
 
-
-### December 2026
-
-| Date | Band | City | Venue | Source |
-|---|---|---|---|---|
-| 2026-12-13 | [The Tubs](https://www.visions.de/tourevent/the-tubs-in-frankfurt/) | Frankfurt |  | VISIONS |
-| 2026-12-13 | [MYSTIC PROPHECY, IRON SAVIOR, GENERATION STEEL](https://www.deaf-forever.de/concert/mystic-prophecy-iron-savior-generation-steel-10/) | Mannheim | 7er Club | Deaf Forever |
 
 ### January 2027
 
@@ -141,8 +135,10 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-04-01 | 🎯 [The Pineapple Thief](https://www.visions.de/tourevent/the-pineapple-thief-in-frankfurt-2/) | Frankfurt |  | VISIONS |
 | 2027-04-02 | [Taunus Metal Festival](https://www.deaf-forever.de/concert/taunus-metal-festival/) | Oberursel | Burgwiesenhalle | Deaf Forever |
 | 2027-04-06 | 🎯 [Mastodon](https://www.visions.de/tourevent/mastodon-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
+| 2027-04-07 | [Strung Out](https://www.visions.de/tourevent/strung-out-in-stuttgart/) | Stuttgart | Goldmarks | VISIONS |
 | 2027-04-09 | [Dÿse](https://www.visions.de/tourevent/dyse-in-stuttgart/) | Stuttgart | Goldmarks | VISIONS |
 | 2027-04-11 | 🎯 [MSG](https://www.deaf-forever.de/concert/msg-11/) | Heidelberg | Halle 02 | Deaf Forever |
+| 2027-04-12 | [Strung Out](https://www.visions.de/tourevent/strung-out-in-wiesbaden/) | Wiesbaden | Kreativfabrik | VISIONS |
 | 2027-04-16 | 🎯 [In Flames & Trivium](https://www.visions.de/tourevent/in-flames-trivium-in-frankfurt/) | Frankfurt | Festhalle Frankfurt | VISIONS |
 | 2027-04-19 | 🎯 [SONATA ARCTICA, RAGE](https://www.deaf-forever.de/concert/sonata-arctica-rage-4/) | Mannheim | Capitol, Mannheim | Deaf Forever |
 | 2027-04-21 | [The Good The Bad And The Zugly](https://www.visions.de/tourevent/the-good-the-bad-and-the-zugly-in-wiesbaden/) | Wiesbaden | Kesselhaus | VISIONS |
@@ -170,6 +166,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-05-09 | [Acht Eimer Hühnerherzen](https://www.visions.de/tourevent/acht-eimer-huehnerherzen-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-05-15 | 🎯 [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | VISIONS |
 | 2027-05-16 | 🎯 [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-frankfurt-2/) ⚠️ sold out | Frankfurt | Festhalle Frankfurt | VISIONS |
+| 2027-05-18 | 🎯 [Mantar](https://www.visions.de/tourevent/mantar-in-weinheim/) | Weinheim | Cafe Central | VISIONS |
 | 2027-05-19 | [Windhand](https://www.visions.de/tourevent/windhand-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-05-24 | 🎯 [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-2/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | VISIONS |
 | 2027-05-25 | 🎯 [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-3/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | VISIONS |
