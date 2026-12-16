@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**48** concerts by your bands · **102** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**48** concerts by your bands · **103** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -190,6 +190,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
 | 2027-07-06 | 🎯 [Beth Gibbons](https://www.visions.de/tourevent/beth-gibbons-in-frankfurt-am-main/) | Frankfurt am Main |  | VISIONS |
+| 2027-07-29 | [Anda Morts](https://www.visions.de/tourevent/anda-morts-in-heidelberg/) | Heidelberg | Metropolink’s Commissary | VISIONS |
 
 ### October 2027
 
