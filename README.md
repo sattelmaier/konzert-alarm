@@ -2,7 +2,7 @@
 
 Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and surroundings), from the [VISIONS](https://www.visions.de) tour dates and the [Deaf Forever](https://www.deaf-forever.de) calendar. Updated daily; a new concert by one of your bands opens an issue (= email).
 
-**48** concerts by your bands · **103** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
+**50** concerts by your bands · **106** concerts in the region · your bands: [`watchlist.csv`](watchlist.csv) · add your own: [`my-bands.txt`](my-bands.txt)
 
 ## 🎯 Your bands
 
@@ -23,6 +23,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-03-05 | [THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM](https://www.deaf-forever.de/concert/the-halo-effect-lacuna-coil-omnium-gatherum-5/) | Wiesbaden | Schlachthof, Wiesbaden | THE HALO EFFECT (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-halo-effect/1592180647) |
 | 2027-03-06 | [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-wiesbaden/) | Wiesbaden | Schlachthof | Blues Pills (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/blues-pills/523499256) |
 | 2027-03-06 | [Graveyard](https://www.visions.de/tourevent/graveyard-in-wiesbaden/) | Wiesbaden | Schlachthof | Graveyard (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/graveyard/267826523) |
+| 2027-03-11 | [Muff Potter](https://www.visions.de/tourevent/muff-potter-in-wiesbaden/) | Wiesbaden | Schlachthof | Muff Potter (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/muff-potter/81079788) |
 | 2027-03-12 | [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-stuttgart/) | Stuttgart | Im Wizemann | Blues Pills (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/blues-pills/523499256) |
 | 2027-03-12 | [Graveyard](https://www.visions.de/tourevent/graveyard-in-stuttgart-2/) | Stuttgart | Im Wizemann | Graveyard (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/graveyard/267826523) |
 | 2027-03-12 | [Musa Dagh](https://www.visions.de/tourevent/musa-dagh-in-stuttgart/) | Stuttgart | Goldmarks | Musa Dagh (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/musa-dagh/1586444455) |
@@ -51,6 +52,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-05-25 | [Die Ärzte](https://www.visions.de/tourevent/die-aerzte-in-stuttgart-3/) ⚠️ sold out | Stuttgart | Hanns-Martin-Schleyer-Halle | Die Ärzte (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/die-%C3%A4rzte/68347153) |
 | 2027-06-20 | [Neurosis](https://www.visions.de/tourevent/neurosis-in-wiesbaden/) | Wiesbaden | Schlachthof | Neurosis (VISIONS review 11 points) | [🎧](https://music.apple.com/de/artist/neurosis/18870036) |
 | 2027-07-06 | [Beth Gibbons](https://www.visions.de/tourevent/beth-gibbons-in-frankfurt-am-main/) | Frankfurt am Main |  | Beth Gibbons (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/beth-gibbons/1978863) |
+| 2027-10-05 | [The Notwist](https://www.visions.de/tourevent/the-notwist-in-heidelberg-2/) | Heidelberg | Stadthalle | The Notwist (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/artist/the-notwist/14957113) |
 | 2027-10-17 | [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-5/) | Stuttgart | Hanns-Martin-Schleyer-Halle | EUROPE (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/foreigner/564219) |
 | 2027-10-19 | [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-6/) | Frankfurt a.M. | Festhalle Frankfurt | EUROPE (Deaf Forever featured) | [🎧](https://music.apple.com/de/artist/foreigner/564219) |
 | 2027-10-21 | [Frank Turner & The Sleeping Souls](https://www.visions.de/tourevent/frank-turner-the-sleeping-souls-in-mannheim/) | Mannheim | Maimarktclub | Frank Turner (VISIONS Album der Woche); The Sleeping Souls (VISIONS Album der Woche) | [🎧](https://music.apple.com/de/search?term=Frank%20Turner%20%26%20The%20Sleeping%20Souls) |
@@ -112,6 +114,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 | 2027-03-10 | [Cult Of Luna](https://www.visions.de/tourevent/cult-of-luna-in-wiesbaden-2/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-03-11 | [CASTLE](https://www.deaf-forever.de/concert/castle-3/) | Stuttgart | Schwarzer Keiler | Deaf Forever |
 | 2027-03-11 | [SOEN](https://www.deaf-forever.de/concert/soen-12/) | Stuttgart | Im Wizemann | Deaf Forever |
+| 2027-03-11 | 🎯 [Muff Potter](https://www.visions.de/tourevent/muff-potter-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-03-12 | [Mr. Irish Bastard](https://www.visions.de/tourevent/mr-irish-bastard-in-frankfurt-2/) | Frankfurt | Das Bett | VISIONS |
 | 2027-03-12 | 🎯 [Blues Pills](https://www.visions.de/tourevent/blues-pills-in-stuttgart/) | Stuttgart | Im Wizemann | VISIONS |
 | 2027-03-12 | 🎯 [Graveyard](https://www.visions.de/tourevent/graveyard-in-stuttgart-2/) | Stuttgart | Im Wizemann | VISIONS |
@@ -180,6 +183,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 |---|---|---|---|---|
 | 2027-06-01 | [The Spooky Eyes](https://www.visions.de/tourevent/the-spooky-eyes-in-mainz/) | Mainz | Kulturklub | VISIONS |
 | 2027-06-02 | [The Spooky Eyes](https://www.visions.de/tourevent/the-spooky-eyes-in-frankfurt-am-main/) | Frankfurt am Main | Ponyhof | VISIONS |
+| 2027-06-16 | [Primus](https://www.visions.de/tourevent/primus-in-mainz/) | Mainz | Zitadelle | VISIONS |
 | 2027-06-19 | [Alice Cooper](https://www.visions.de/tourevent/alice-cooper-in-rastatt/) | Rastatt | Schlosshof | VISIONS |
 | 2027-06-20 | 🎯 [Neurosis](https://www.visions.de/tourevent/neurosis-in-wiesbaden/) | Wiesbaden | Schlachthof | VISIONS |
 | 2027-06-28 | [The Pogues](https://www.visions.de/tourevent/the-pogues/) | Wiesbaden | Schlachthof | VISIONS |
@@ -196,6 +200,7 @@ Concerts near **Mannheim · Karlsruhe · Mainz · Stuttgart · Frankfurt** (and 
 
 | Date | Band | City | Venue | Source |
 |---|---|---|---|---|
+| 2027-10-05 | 🎯 [The Notwist](https://www.visions.de/tourevent/the-notwist-in-heidelberg-2/) | Heidelberg | Stadthalle | VISIONS |
 | 2027-10-12 | [Dream Theater](https://www.visions.de/tourevent/dream-theater-in-stuttgart-2/) | Stuttgart | Porsche Arena | VISIONS |
 | 2027-10-17 | 🎯 [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-5/) | Stuttgart | Hanns-Martin-Schleyer-Halle | Deaf Forever |
 | 2027-10-19 | 🎯 [FOREIGNER, EUROPE](https://www.deaf-forever.de/concert/foreigner-europe-6/) | Frankfurt a.M. | Festhalle Frankfurt | Deaf Forever |
